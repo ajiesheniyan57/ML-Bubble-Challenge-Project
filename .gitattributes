@@ -1,0 +1,6 @@
+data/features/email_features.csv filter=lfs diff=lfs merge=lfs -text
+data/cleaned/email_clean.csv filter=lfs diff=lfs merge=lfs -text
+models/url_pipeline.pkl filter=lfs diff=lfs merge=lfs -text
+data/splits/email/train.csv filter=lfs diff=lfs merge=lfs -text
+data/splits/email/test.csv filter=lfs diff=lfs merge=lfs -text
+data/features/url_features.csv filter=lfs diff=lfs merge=lfs -text
